@@ -1,0 +1,33 @@
+# Sentry Config File
+.env.sentry-build-plugin
+.env
+local-config.js
+my-secret-folder
+# Dependencies
+node_modules/
+
+# Android / Gradle / C++ build artifacts
+/android/build/
+/android/app/build/
+/android/app/.cxx/
+/android/.gradle/
+*.apk
+*.aab
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+# Signing keys
+*.keystore
+*.jks
+!android/app/debug.keystore
+
+# Firebase and Sentry secrets
+android/app/google-services.json
+android/sentry.properties
+sentry.properties
+
+# Machine-specific files
+android/local.properties
+*.log
