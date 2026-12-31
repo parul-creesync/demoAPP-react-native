@@ -4,7 +4,7 @@ import { getCrashlytics, crash } from '@react-native-firebase/crashlytics';
 import * as Sentry from '@sentry/react-native';
 import { Ionicons } from '@react-native-vector-icons/ionicons/static';
 
-const SHOW_CRASH_TESTS = true; // false for the real release
+const SHOW_CRASH_TESTS = false; // false for the real release
 
 export default function CrashTest({ screen = 'Unknown' }) {
     const [nonFatal, setNonFatal] = useState(false);
